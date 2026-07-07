@@ -32,7 +32,7 @@ Cypress.Commands.add('apiRequest', (method, endpoint, options = {}) => {
         url: `https://gorest.co.in${endpoint}`,
 
         headers: {
-            Authorization: 'Bearer 1dbfe07bccb7a9b5f71cca2e2afc6007d653c67af90ef54bb3fac4d63920ac12',
+            Authorization: 'Bearer <YOUR_ACCESS_TOKEN>',
             ...options.headers
         },
 
